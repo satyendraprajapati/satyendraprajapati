@@ -57,7 +57,7 @@ jobs:
         run: |
           if [ -d dist ]; then
             cp dist/*.svg assets/generated/
-            rm -rf dist
+            sudo rm -rf dist # files are created by a Docker container as root
           fi
 
       - name: Set up Python
