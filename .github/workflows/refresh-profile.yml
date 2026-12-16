@@ -1,0 +1,83 @@
+# Refreshes the dynamic parts of the profile once a day:
+#   1. Stats cards (contributions, languages, stats)  -> assets/generated/cards/
+#   2. Contribution "snake" animation                 -> assets/generated/
+#   3. "Latest activity" and "Latest blog posts"      -> README.md
+# Uses only the built-in GITHUB_TOKEN (no personal token needed).
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # every day at 03:17 UTC = 08:47 IST
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write # needed only to commit the refreshed files
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Generate stats cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        continue-on-error: true # if this service fails, the old cards stay
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          THEME: github_dark
+          UTC_OFFSET: 5 # India is UTC+5:30; the tool accepts whole hours
+          AUTO_PUSH: false # we commit everything together at the end
+
+      - name: Move stats cards into assets/
+        run: |
+          if [ -d profile-summary-card-output/github_dark ]; then
+            mkdir -p assets/generated/cards
+            cp profile-summary-card-output/github_dark/*.svg assets/generated/cards/
+          fi
+          rm -rf profile-summary-card-output
+
+      - name: Generate contribution animation
+        uses: Platane/snk@v3
+        continue-on-error: true
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#06B6D4&color_dots=#161B22,#1E3A8A,#3B82F6,#8B5CF6,#06B6D4
+            dist/snake-light.svg?palette=github-light&color_snake=#8B5CF6
+
+      - name: Move animation into assets/
+        run: |
+          if [ -d dist ]; then
+            cp dist/*.svg assets/generated/
+            rm -rf dist
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update activity and blog sections
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_readme.py
+
+      - name: Commit changes (only if something changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/generated
+          if git diff --cached --quiet; then
+            echo "Nothing changed today."
+          else
+            git commit -m "chore: daily profile refresh [skip ci]"
+            git push
+          fi

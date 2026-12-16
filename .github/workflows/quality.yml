@@ -1,0 +1,49 @@
+# Quality checks for the profile README:
+#   - Markdown style (markdownlint)
+#   - Every local image exists and every SVG is valid
+#   - No broken external links (weekly + on every change)
+name: Quality checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "23 4 * * 1" # every Monday 04:23 UTC: catch links that broke over time
+  workflow_dispatch:
+
+permissions:
+  contents: read # read-only: these checks never change files
+
+jobs:
+  markdown:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lint Markdown
+        uses: DavidAnson/markdownlint-cli2-action@v25
+        with:
+          globs: "**/*.md"
+
+  assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check images, SVGs and README markers
+        run: python scripts/check_assets.py
+
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-retries 3 --accept 200,206,429 README.md
+          fail: true

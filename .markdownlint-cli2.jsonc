@@ -1,0 +1,9 @@
+{
+  // Rules switched off on purpose for a profile README:
+  "config": {
+    "MD013": false, // long lines are fine (links, image tags)
+    "MD033": false, // inline HTML is needed for images, layout and <details>
+    "MD041": false  // the file starts with a banner image, not a heading
+  },
+  "ignores": ["node_modules/**"]
+}

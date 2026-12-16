@@ -1,0 +1,4 @@
+# LinkedIn blocks automated link checkers (returns status 999) - the link is valid.
+https://www\.linkedin\.com/.*
+# Visiting the view counter from a checker would add fake profile views.
+https://komarev\.com/.*
