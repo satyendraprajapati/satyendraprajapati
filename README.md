@@ -124,7 +124,10 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 20 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
+- ⬆️ 21 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one today
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · today
+- ⬆️ 1 push to [backend_Satyendra](https://github.com/satyendraprajapati/backend_Satyendra) · today
+- ⬆️ 1 push to [amazon](https://github.com/satyendraprajapati/amazon) · today
 
 <sub>Public activity since 2026-11-15. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
@@ -132,11 +135,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Cleaning Inconsistent Text Casing in Excel: UPPER, LOWER, PROPER, and When Each One Breaks](https://blog-website-navy-one.vercel.app/blog/cleaning-inconsistent-text-casing-in-excel-upper-lower-proper-and-when-each-one-breaks)
+- [Power BI vs. Tableau for Data Analysts: What Actually Transfers and What Doesn't](https://blog-website-navy-one.vercel.app/blog/power-bi-vs-tableau-for-data-analysts-what-actually-transfers-and-what-doesnt)
+- [Using PowerPoint's Image Creator to Generate Custom Background Art for a Data Deck Without Stock Photos](https://blog-website-navy-one.vercel.app/blog/using-powerpoints-image-creator-to-generate-custom-background-art-for-a-data-deck-without-stock-photos)
+- [When to Migrate Your Data Portfolio From Vite to Astro for Better SEO (and When Not To)](https://blog-website-navy-one.vercel.app/blog/when-to-migrate-your-data-portfolio-from-vite-to-astro-for-better-seo-and-when-not-to)
 - [Building a Marimekko (Variable-Width Column) Chart Natively in PowerPoint to Show Two Dimensions of Data at Once](https://blog-website-navy-one.vercel.app/blog/building-a-marimekko-variable-width-column-chart-natively-in-powerpoint-to-show-two-dimensions-of-data-at-once)
-- [Excel's Implicit Intersection Operator (@): Why It Shows Up in Your Formulas](https://blog-website-navy-one.vercel.app/blog/excels-implicit-intersection-operator-why-shows-up-in-your-formulas)
-- [Unpivoting Wide Excel Exports in Power Query: Turning Monthly Columns Into Rows Power BI Can Actually Use](https://blog-website-navy-one.vercel.app/blog/unpivoting-wide-excel-exports-in-power-query-turning-monthly-columns-into-rows-power-bi-can-actually-use)
-- [Using Chrome DevTools' Network Tab to Diagnose a Slow-Loading Dashboard](https://blog-website-navy-one.vercel.app/blog/using-chrome-devtools-network-tab-to-diagnose-a-slow-loading-dashboard)
-- [Choosing the Right Slide Transition and Timing for a Professional, Not Distracting, Data Deck](https://blog-website-navy-one.vercel.app/blog/choosing-the-right-slide-transition-and-timing-for-a-professional-not-distracting-data-deck)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
