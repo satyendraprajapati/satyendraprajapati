@@ -124,22 +124,23 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 21 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one today
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · today
-- ⬆️ 1 push to [backend_Satyendra](https://github.com/satyendraprajapati/backend_Satyendra) · today
-- ⬆️ 1 push to [amazon](https://github.com/satyendraprajapati/amazon) · today
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · yesterday
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · yesterday
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · yesterday
+- ⬆️ 19 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · yesterday
 
-<sub>Public activity since 2026-11-15. Updated daily by GitHub Actions.</sub>
+<sub>Public activity since 2026-11-18. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
 
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Excel's Subtotal Command: Automatically Inserting Group Totals in Sorted Data](https://blog-website-navy-one.vercel.app/blog/excels-subtotal-command-automatically-inserting-group-totals-in-sorted-data)
+- [Fixing a PowerPoint Chart That's Plotting the Wrong Axis with Switch Row/Column and Select Data](https://blog-website-navy-one.vercel.app/blog/fixing-a-powerpoint-chart-thats-plotting-the-wrong-axis-with-switch-row-column-and-select-data)
+- [Fluid Typography in Tailwind: Using CSS clamp() So Your Blog's Text Scales Without Breakpoints](https://blog-website-navy-one.vercel.app/blog/fluid-typography-in-tailwind-using-css-clamp-so-your-blogs-text-scales-without-breakpoints)
+- [Power BI's Power Automate Visual: Triggering a Flow From Inside a Report](https://blog-website-navy-one.vercel.app/blog/power-bis-power-automate-visual-triggering-a-flow-from-inside-a-report)
 - [Cleaning Inconsistent Text Casing in Excel: UPPER, LOWER, PROPER, and When Each One Breaks](https://blog-website-navy-one.vercel.app/blog/cleaning-inconsistent-text-casing-in-excel-upper-lower-proper-and-when-each-one-breaks)
-- [Power BI vs. Tableau for Data Analysts: What Actually Transfers and What Doesn't](https://blog-website-navy-one.vercel.app/blog/power-bi-vs-tableau-for-data-analysts-what-actually-transfers-and-what-doesnt)
-- [Using PowerPoint's Image Creator to Generate Custom Background Art for a Data Deck Without Stock Photos](https://blog-website-navy-one.vercel.app/blog/using-powerpoints-image-creator-to-generate-custom-background-art-for-a-data-deck-without-stock-photos)
-- [When to Migrate Your Data Portfolio From Vite to Astro for Better SEO (and When Not To)](https://blog-website-navy-one.vercel.app/blog/when-to-migrate-your-data-portfolio-from-vite-to-astro-for-better-seo-and-when-not-to)
-- [Building a Marimekko (Variable-Width Column) Chart Natively in PowerPoint to Show Two Dimensions of Data at Once](https://blog-website-navy-one.vercel.app/blog/building-a-marimekko-variable-width-column-chart-natively-in-powerpoint-to-show-two-dimensions-of-data-at-once)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
