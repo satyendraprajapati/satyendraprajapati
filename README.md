@@ -124,11 +124,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · yesterday
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · yesterday
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · yesterday
-- ⬆️ 19 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · yesterday
+- ⬆️ 20 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 2 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 2 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 2 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 2 days ago
 
 <sub>Public activity since 2026-11-18. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
@@ -136,11 +136,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Grouping Worksheet Tabs in Excel to Edit or Format Multiple Sheets at Once](https://blog-website-navy-one.vercel.app/blog/grouping-worksheet-tabs-in-excel-to-edit-or-format-multiple-sheets-at-once)
+- [JavaScript's map, filter, and reduce: The Excel Formula Equivalents Every Data Analyst Already Knows](https://blog-website-navy-one.vercel.app/blog/javascripts-map-filter-and-reduce-the-excel-formula-equivalents-every-data-analyst-already-knows)
+- [Power BI's Visual Header Icons: Focus Mode, Pin to Dashboard, and What Each One Actually Does](https://blog-website-navy-one.vercel.app/blog/power-bis-visual-header-icons-focus-mode-pin-to-dashboard-and-what-each-one-actually-does)
+- [Using PowerPoint's Notes Page View to Print a Leave-Behind With Full Analysis Notes Under Each Slide](https://blog-website-navy-one.vercel.app/blog/using-powerpoints-notes-page-view-to-print-a-leave-behind-with-full-analysis-notes-under-each-slide)
 - [Excel's Subtotal Command: Automatically Inserting Group Totals in Sorted Data](https://blog-website-navy-one.vercel.app/blog/excels-subtotal-command-automatically-inserting-group-totals-in-sorted-data)
-- [Fixing a PowerPoint Chart That's Plotting the Wrong Axis with Switch Row/Column and Select Data](https://blog-website-navy-one.vercel.app/blog/fixing-a-powerpoint-chart-thats-plotting-the-wrong-axis-with-switch-row-column-and-select-data)
-- [Fluid Typography in Tailwind: Using CSS clamp() So Your Blog's Text Scales Without Breakpoints](https://blog-website-navy-one.vercel.app/blog/fluid-typography-in-tailwind-using-css-clamp-so-your-blogs-text-scales-without-breakpoints)
-- [Power BI's Power Automate Visual: Triggering a Flow From Inside a Report](https://blog-website-navy-one.vercel.app/blog/power-bis-power-automate-visual-triggering-a-flow-from-inside-a-report)
-- [Cleaning Inconsistent Text Casing in Excel: UPPER, LOWER, PROPER, and When Each One Breaks](https://blog-website-navy-one.vercel.app/blog/cleaning-inconsistent-text-casing-in-excel-upper-lower-proper-and-when-each-one-breaks)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
