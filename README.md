@@ -124,23 +124,23 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 20 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 2 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 2 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 2 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 2 days ago
+- ⬆️ 19 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one 2 days ago
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 3 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 3 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 3 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 3 days ago
 
-<sub>Public activity since 2026-11-18. Updated daily by GitHub Actions.</sub>
+<sub>Public activity since 2026-11-22. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
 
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [DAX ALLNOBLANKROW: Excluding the Hidden Blank Row a Mismatched Relationship Adds to a Table](https://blog-website-navy-one.vercel.app/blog/dax-allnoblankrow-excluding-the-hidden-blank-row-a-mismatched-relationship-adds-to-a-table)
+- [Excel's HYPERLINK Function: Building a Clickable Table of Contents for Multi-Sheet Workbooks](https://blog-website-navy-one.vercel.app/blog/excels-hyperlink-function-building-a-clickable-table-of-contents-for-multi-sheet-workbooks)
+- [Reliably Firing a 'Post Read to the End' Analytics Event When a Reader Closes the Tab With navigator.sendBeacon](https://blog-website-navy-one.vercel.app/blog/reliably-firing-a-post-read-to-the-end-analytics-event-when-a-reader-closes-the-tab-with-navigator-sendbeacon)
+- [Typing Trend Arrows and Delta Symbols Directly Into PowerPoint Text Without Icons or Shapes](https://blog-website-navy-one.vercel.app/blog/typing-trend-arrows-and-delta-symbols-directly-into-powerpoint-text-without-icons-or-shapes)
 - [Grouping Worksheet Tabs in Excel to Edit or Format Multiple Sheets at Once](https://blog-website-navy-one.vercel.app/blog/grouping-worksheet-tabs-in-excel-to-edit-or-format-multiple-sheets-at-once)
-- [JavaScript's map, filter, and reduce: The Excel Formula Equivalents Every Data Analyst Already Knows](https://blog-website-navy-one.vercel.app/blog/javascripts-map-filter-and-reduce-the-excel-formula-equivalents-every-data-analyst-already-knows)
-- [Power BI's Visual Header Icons: Focus Mode, Pin to Dashboard, and What Each One Actually Does](https://blog-website-navy-one.vercel.app/blog/power-bis-visual-header-icons-focus-mode-pin-to-dashboard-and-what-each-one-actually-does)
-- [Using PowerPoint's Notes Page View to Print a Leave-Behind With Full Analysis Notes Under Each Slide](https://blog-website-navy-one.vercel.app/blog/using-powerpoints-notes-page-view-to-print-a-leave-behind-with-full-analysis-notes-under-each-slide)
-- [Excel's Subtotal Command: Automatically Inserting Group Totals in Sorted Data](https://blog-website-navy-one.vercel.app/blog/excels-subtotal-command-automatically-inserting-group-totals-in-sorted-data)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
