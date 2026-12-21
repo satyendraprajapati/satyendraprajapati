@@ -124,11 +124,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 19 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one 2 days ago
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 3 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 3 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 3 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 3 days ago
+- ⬆️ 21 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 4 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 4 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 4 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 4 days ago
 
 <sub>Public activity since 2026-11-22. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
@@ -136,11 +136,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Building a Native Stock Chart in PowerPoint to Show a KPI's Range, Not Just a Single Point](https://blog-website-navy-one.vercel.app/blog/building-a-native-stock-chart-in-powerpoint-to-show-a-kpis-range-not-just-a-single-point)
+- [Excel PivotTable Report Layouts: Compact, Outline, and Tabular (and Why Repeat Item Labels Matters)](https://blog-website-navy-one.vercel.app/blog/excel-pivottable-report-layouts-compact-outline-and-tabular-and-why-repeat-item-labels-matters)
+- [Power BI's New Card Visual: Callout Values and Modifiers Without a DAX Workaround](https://blog-website-navy-one.vercel.app/blog/power-bis-new-card-visual-callout-values-and-modifiers-without-a-dax-workaround)
+- [Speeding Up First Paint on Your React Blog with preconnect and dns-prefetch Resource Hints](https://blog-website-navy-one.vercel.app/blog/speeding-up-first-paint-on-your-react-blog-with-preconnect-and-dns-prefetch-resource-hints)
 - [DAX ALLNOBLANKROW: Excluding the Hidden Blank Row a Mismatched Relationship Adds to a Table](https://blog-website-navy-one.vercel.app/blog/dax-allnoblankrow-excluding-the-hidden-blank-row-a-mismatched-relationship-adds-to-a-table)
-- [Excel's HYPERLINK Function: Building a Clickable Table of Contents for Multi-Sheet Workbooks](https://blog-website-navy-one.vercel.app/blog/excels-hyperlink-function-building-a-clickable-table-of-contents-for-multi-sheet-workbooks)
-- [Reliably Firing a 'Post Read to the End' Analytics Event When a Reader Closes the Tab With navigator.sendBeacon](https://blog-website-navy-one.vercel.app/blog/reliably-firing-a-post-read-to-the-end-analytics-event-when-a-reader-closes-the-tab-with-navigator-sendbeacon)
-- [Typing Trend Arrows and Delta Symbols Directly Into PowerPoint Text Without Icons or Shapes](https://blog-website-navy-one.vercel.app/blog/typing-trend-arrows-and-delta-symbols-directly-into-powerpoint-text-without-icons-or-shapes)
-- [Grouping Worksheet Tabs in Excel to Edit or Format Multiple Sheets at Once](https://blog-website-navy-one.vercel.app/blog/grouping-worksheet-tabs-in-excel-to-edit-or-format-multiple-sheets-at-once)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
