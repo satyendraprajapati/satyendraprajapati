@@ -124,11 +124,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 21 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 4 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 4 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 4 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 4 days ago
+- ⬆️ 22 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 5 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 5 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 5 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 5 days ago
 
 <sub>Public activity since 2026-11-22. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
@@ -136,11 +136,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Mastering Excel's AutoFilter Dropdowns Beyond the Basic Checkbox List](https://blog-website-navy-one.vercel.app/blog/mastering-excels-autofilter-dropdowns-beyond-the-basic-checkbox-list)
+- [Troubleshooting a Failed Power BI Refresh: Reading the Refresh History Error Messages](https://blog-website-navy-one.vercel.app/blog/troubleshooting-a-failed-power-bi-refresh-reading-the-refresh-history-error-messages)
+- [Turning Hand-Drawn Sketches into Clean Shapes and Tables in PowerPoint with Ink to Shape and Ink to Table](https://blog-website-navy-one.vercel.app/blog/turning-hand-drawn-sketches-into-clean-shapes-and-tables-in-powerpoint-with-ink-to-shape-and-ink-to-table)
+- [Understanding JWTs: What's Inside the Token Your Dashboard API Sends](https://blog-website-navy-one.vercel.app/blog/understanding-jwts-whats-inside-the-token-your-dashboard-api-sends)
 - [Building a Native Stock Chart in PowerPoint to Show a KPI's Range, Not Just a Single Point](https://blog-website-navy-one.vercel.app/blog/building-a-native-stock-chart-in-powerpoint-to-show-a-kpis-range-not-just-a-single-point)
-- [Excel PivotTable Report Layouts: Compact, Outline, and Tabular (and Why Repeat Item Labels Matters)](https://blog-website-navy-one.vercel.app/blog/excel-pivottable-report-layouts-compact-outline-and-tabular-and-why-repeat-item-labels-matters)
-- [Power BI's New Card Visual: Callout Values and Modifiers Without a DAX Workaround](https://blog-website-navy-one.vercel.app/blog/power-bis-new-card-visual-callout-values-and-modifiers-without-a-dax-workaround)
-- [Speeding Up First Paint on Your React Blog with preconnect and dns-prefetch Resource Hints](https://blog-website-navy-one.vercel.app/blog/speeding-up-first-paint-on-your-react-blog-with-preconnect-and-dns-prefetch-resource-hints)
-- [DAX ALLNOBLANKROW: Excluding the Hidden Blank Row a Mismatched Relationship Adds to a Table](https://blog-website-navy-one.vercel.app/blog/dax-allnoblankrow-excluding-the-hidden-blank-row-a-mismatched-relationship-adds-to-a-table)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
