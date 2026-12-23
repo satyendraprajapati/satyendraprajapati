@@ -124,23 +124,23 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 22 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 5 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 5 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 5 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 5 days ago
+- ⬆️ 20 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one today
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 6 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 6 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 6 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 6 days ago
 
-<sub>Public activity since 2026-11-22. Updated daily by GitHub Actions.</sub>
+<sub>Public activity since 2026-11-24. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
 
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [CORREL and COVARIANCE.P: Measuring How Two Metrics Move Together in Excel](https://blog-website-navy-one.vercel.app/blog/correl-and-covariance-p-measuring-how-two-metrics-move-together-in-excel)
+- [Power BI's Auto Date/Time Setting: Why It's Quietly Bloating Your Model (and How to Turn It Off)](https://blog-website-navy-one.vercel.app/blog/power-bis-auto-date-time-setting-why-its-quietly-bloating-your-model-and-how-to-turn-it-off)
+- [PowerPoint's Animation Painter: Copying an Animation's Timing and Trigger to Every Chart in a Data Deck](https://blog-website-navy-one.vercel.app/blog/powerpoints-animation-painter-copying-an-animations-timing-and-trigger-to-every-chart-in-a-data-deck)
+- [Using the Native HTML dialog Element for an Accessible Modal in Your React Data Dashboard](https://blog-website-navy-one.vercel.app/blog/using-the-native-html-dialog-element-for-an-accessible-modal-in-your-react-data-dashboard)
 - [Mastering Excel's AutoFilter Dropdowns Beyond the Basic Checkbox List](https://blog-website-navy-one.vercel.app/blog/mastering-excels-autofilter-dropdowns-beyond-the-basic-checkbox-list)
-- [Troubleshooting a Failed Power BI Refresh: Reading the Refresh History Error Messages](https://blog-website-navy-one.vercel.app/blog/troubleshooting-a-failed-power-bi-refresh-reading-the-refresh-history-error-messages)
-- [Turning Hand-Drawn Sketches into Clean Shapes and Tables in PowerPoint with Ink to Shape and Ink to Table](https://blog-website-navy-one.vercel.app/blog/turning-hand-drawn-sketches-into-clean-shapes-and-tables-in-powerpoint-with-ink-to-shape-and-ink-to-table)
-- [Understanding JWTs: What's Inside the Token Your Dashboard API Sends](https://blog-website-navy-one.vercel.app/blog/understanding-jwts-whats-inside-the-token-your-dashboard-api-sends)
-- [Building a Native Stock Chart in PowerPoint to Show a KPI's Range, Not Just a Single Point](https://blog-website-navy-one.vercel.app/blog/building-a-native-stock-chart-in-powerpoint-to-show-a-kpis-range-not-just-a-single-point)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
