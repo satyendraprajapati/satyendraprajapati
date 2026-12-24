@@ -124,11 +124,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 20 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one today
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 6 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 6 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 6 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 6 days ago
+- ⬆️ 20 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 7 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 7 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 7 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 7 days ago
 
 <sub>Public activity since 2026-11-24. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
@@ -136,11 +136,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [A Pre-Presentation Checklist for Data Decks: What to Check Before You Present](https://blog-website-navy-one.vercel.app/blog/a-pre-presentation-checklist-for-data-decks)
+- [Excel Interview Questions Data Analysts Actually Get Asked (and How to Answer Them)](https://blog-website-navy-one.vercel.app/blog/excel-interview-questions-data-analysts-actually-get-asked)
+- [Promises and Async/Await Explained for Data Analysts Calling APIs in JavaScript](https://blog-website-navy-one.vercel.app/blog/promises-and-async-await-explained-for-data-analysts-calling-apis-in-javascript)
+- [Using Power BI's Enter Data Feature to Build Quick Lookup and Mapping Tables Without Power Query](https://blog-website-navy-one.vercel.app/blog/using-power-bis-enter-data-feature-to-build-quick-lookup-and-mapping-tables)
 - [CORREL and COVARIANCE.P: Measuring How Two Metrics Move Together in Excel](https://blog-website-navy-one.vercel.app/blog/correl-and-covariance-p-measuring-how-two-metrics-move-together-in-excel)
-- [Power BI's Auto Date/Time Setting: Why It's Quietly Bloating Your Model (and How to Turn It Off)](https://blog-website-navy-one.vercel.app/blog/power-bis-auto-date-time-setting-why-its-quietly-bloating-your-model-and-how-to-turn-it-off)
-- [PowerPoint's Animation Painter: Copying an Animation's Timing and Trigger to Every Chart in a Data Deck](https://blog-website-navy-one.vercel.app/blog/powerpoints-animation-painter-copying-an-animations-timing-and-trigger-to-every-chart-in-a-data-deck)
-- [Using the Native HTML dialog Element for an Accessible Modal in Your React Data Dashboard](https://blog-website-navy-one.vercel.app/blog/using-the-native-html-dialog-element-for-an-accessible-modal-in-your-react-data-dashboard)
-- [Mastering Excel's AutoFilter Dropdowns Beyond the Basic Checkbox List](https://blog-website-navy-one.vercel.app/blog/mastering-excels-autofilter-dropdowns-beyond-the-basic-checkbox-list)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
