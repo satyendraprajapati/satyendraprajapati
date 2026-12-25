@@ -124,23 +124,23 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 20 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 7 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 7 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 7 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 7 days ago
+- ⬆️ 19 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one 2 days ago
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 8 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 8 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 8 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 8 days ago
 
-<sub>Public activity since 2026-11-24. Updated daily by GitHub Actions.</sub>
+<sub>Public activity since 2026-11-25. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
 
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [DAX WINDOW, OFFSET, and INDEX: New Functions for Getting a Specific Row Without RANKX](https://blog-website-navy-one.vercel.app/blog/dax-window-offset-and-index-new-functions-for-getting-a-specific-row-without-rankx)
+- [Excel's SKEW, KURT, and STANDARDIZE: Measuring Distribution Shape Beyond Average and Spread](https://blog-website-navy-one.vercel.app/blog/excels-skew-kurt-and-standardize-measuring-distribution-shape-beyond-average-and-spread)
+- [PowerPoint's Paste Options: Keep Source Formatting vs. Use Destination Theme When Reusing Slides and Charts](https://blog-website-navy-one.vercel.app/blog/powerpoints-paste-options-keep-source-formatting-vs-use-destination-theme-when-reusing-slides-and-charts)
+- [React.memo, useMemo, and useCallback: Preventing Unnecessary Re-Renders in a Data Dashboard](https://blog-website-navy-one.vercel.app/blog/react-memo-usememo-and-usecallback-preventing-unnecessary-re-renders-in-a-data-dashboard)
 - [A Pre-Presentation Checklist for Data Decks: What to Check Before You Present](https://blog-website-navy-one.vercel.app/blog/a-pre-presentation-checklist-for-data-decks)
-- [Excel Interview Questions Data Analysts Actually Get Asked (and How to Answer Them)](https://blog-website-navy-one.vercel.app/blog/excel-interview-questions-data-analysts-actually-get-asked)
-- [Promises and Async/Await Explained for Data Analysts Calling APIs in JavaScript](https://blog-website-navy-one.vercel.app/blog/promises-and-async-await-explained-for-data-analysts-calling-apis-in-javascript)
-- [Using Power BI's Enter Data Feature to Build Quick Lookup and Mapping Tables Without Power Query](https://blog-website-navy-one.vercel.app/blog/using-power-bis-enter-data-feature-to-build-quick-lookup-and-mapping-tables)
-- [CORREL and COVARIANCE.P: Measuring How Two Metrics Move Together in Excel](https://blog-website-navy-one.vercel.app/blog/correl-and-covariance-p-measuring-how-two-metrics-move-together-in-excel)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
