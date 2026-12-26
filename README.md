@@ -124,11 +124,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 19 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one 2 days ago
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 8 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 8 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 8 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 8 days ago
+- ⬆️ 19 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one 3 days ago
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 9 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 9 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 9 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 9 days ago
 
 <sub>Public activity since 2026-11-25. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
@@ -136,11 +136,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Excel's WRAPROWS and WRAPCOLS: Turning a Flat List Into a Grid Without Dragging a Formula](https://blog-website-navy-one.vercel.app/blog/excels-wraprows-and-wrapcols-turning-a-flat-list-into-a-grid-without-dragging-a-formula)
+- [Power BI's Dynamic M Query Parameters: Pushing Slicer Selections Into a DirectQuery Source](https://blog-website-navy-one.vercel.app/blog/power-bis-dynamic-m-query-parameters-pushing-slicer-selections-into-a-directquery-source)
+- [The Resize Observer API: Resizing Dashboard Charts Without a Window Resize Listener](https://blog-website-navy-one.vercel.app/blog/the-resize-observer-api-resizing-dashboard-charts-without-a-window-resize-listener)
+- [Using PowerPoint's Find and Replace to Update a Metric Name Across an Entire Data Deck](https://blog-website-navy-one.vercel.app/blog/using-powerpoints-find-and-replace-to-update-a-metric-name-across-an-entire-data-deck)
 - [DAX WINDOW, OFFSET, and INDEX: New Functions for Getting a Specific Row Without RANKX](https://blog-website-navy-one.vercel.app/blog/dax-window-offset-and-index-new-functions-for-getting-a-specific-row-without-rankx)
-- [Excel's SKEW, KURT, and STANDARDIZE: Measuring Distribution Shape Beyond Average and Spread](https://blog-website-navy-one.vercel.app/blog/excels-skew-kurt-and-standardize-measuring-distribution-shape-beyond-average-and-spread)
-- [PowerPoint's Paste Options: Keep Source Formatting vs. Use Destination Theme When Reusing Slides and Charts](https://blog-website-navy-one.vercel.app/blog/powerpoints-paste-options-keep-source-formatting-vs-use-destination-theme-when-reusing-slides-and-charts)
-- [React.memo, useMemo, and useCallback: Preventing Unnecessary Re-Renders in a Data Dashboard](https://blog-website-navy-one.vercel.app/blog/react-memo-usememo-and-usecallback-preventing-unnecessary-re-renders-in-a-data-dashboard)
-- [A Pre-Presentation Checklist for Data Decks: What to Check Before You Present](https://blog-website-navy-one.vercel.app/blog/a-pre-presentation-checklist-for-data-decks)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
