@@ -124,23 +124,23 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 19 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one 3 days ago
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 9 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 9 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 9 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 9 days ago
+- ⬆️ 18 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one 4 days ago
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 10 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 10 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 10 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 10 days ago
 
-<sub>Public activity since 2026-11-25. Updated daily by GitHub Actions.</sub>
+<sub>Public activity since 2026-11-26. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
 
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Building a Bar Chart Race Animation in PowerPoint with the Morph Transition](https://blog-website-navy-one.vercel.app/blog/building-a-bar-chart-race-animation-in-powerpoint-with-the-morph-transition)
+- [Excel's Split Window: Comparing Two Distant Parts of the Same Sheet Without Scrolling](https://blog-website-navy-one.vercel.app/blog/excels-split-window-comparing-two-distant-parts-of-the-same-sheet-without-scrolling)
+- [Power BI's Error Bars: Showing a Measure's Uncertainty, Not Just Its Average](https://blog-website-navy-one.vercel.app/blog/power-bis-error-bars-showing-a-measures-uncertainty-not-just-its-average)
+- [Using the Broadcast Channel API to Keep Your React Blog's Theme in Sync Across Open Tabs](https://blog-website-navy-one.vercel.app/blog/using-the-broadcast-channel-api-to-keep-your-react-blogs-theme-in-sync-across-open-tabs)
 - [Excel's WRAPROWS and WRAPCOLS: Turning a Flat List Into a Grid Without Dragging a Formula](https://blog-website-navy-one.vercel.app/blog/excels-wraprows-and-wrapcols-turning-a-flat-list-into-a-grid-without-dragging-a-formula)
-- [Power BI's Dynamic M Query Parameters: Pushing Slicer Selections Into a DirectQuery Source](https://blog-website-navy-one.vercel.app/blog/power-bis-dynamic-m-query-parameters-pushing-slicer-selections-into-a-directquery-source)
-- [The Resize Observer API: Resizing Dashboard Charts Without a Window Resize Listener](https://blog-website-navy-one.vercel.app/blog/the-resize-observer-api-resizing-dashboard-charts-without-a-window-resize-listener)
-- [Using PowerPoint's Find and Replace to Update a Metric Name Across an Entire Data Deck](https://blog-website-navy-one.vercel.app/blog/using-powerpoints-find-and-replace-to-update-a-metric-name-across-an-entire-data-deck)
-- [DAX WINDOW, OFFSET, and INDEX: New Functions for Getting a Specific Row Without RANKX](https://blog-website-navy-one.vercel.app/blog/dax-window-offset-and-index-new-functions-for-getting-a-specific-row-without-rankx)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
