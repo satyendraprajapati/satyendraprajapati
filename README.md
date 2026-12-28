@@ -124,23 +124,23 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 18 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one 4 days ago
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 10 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 10 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 10 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 10 days ago
+- ⬆️ 18 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 11 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 11 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 11 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 11 days ago
 
-<sub>Public activity since 2026-11-26. Updated daily by GitHub Actions.</sub>
+<sub>Public activity since 2026-11-28. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
 
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Connecting Excel to a SQL Database with Power Query Instead of CSV Exports](https://blog-website-navy-one.vercel.app/blog/connecting-excel-to-a-sql-database-with-power-query-instead-of-csv-exports)
+- [DAX ALLCROSSFILTERED: Clearing Relationship Filters Even ALL() Can't Reach](https://blog-website-navy-one.vercel.app/blog/dax-allcrossfiltered-clearing-relationship-filters-even-all-cant-reach)
+- [Looping Through a Paginated API Without Getting Rate-Limited: A Reusable Pattern for Data Analysts](https://blog-website-navy-one.vercel.app/blog/looping-through-a-paginated-api-without-getting-rate-limited-a-reusable-pattern-for-data-analysts)
+- [Using PowerPoint's Smart Lookup to Define a Metric or Term Without Leaving Your Slide](https://blog-website-navy-one.vercel.app/blog/using-powerpoints-smart-lookup-to-define-a-metric-or-term-without-leaving-your-slide)
 - [Building a Bar Chart Race Animation in PowerPoint with the Morph Transition](https://blog-website-navy-one.vercel.app/blog/building-a-bar-chart-race-animation-in-powerpoint-with-the-morph-transition)
-- [Excel's Split Window: Comparing Two Distant Parts of the Same Sheet Without Scrolling](https://blog-website-navy-one.vercel.app/blog/excels-split-window-comparing-two-distant-parts-of-the-same-sheet-without-scrolling)
-- [Power BI's Error Bars: Showing a Measure's Uncertainty, Not Just Its Average](https://blog-website-navy-one.vercel.app/blog/power-bis-error-bars-showing-a-measures-uncertainty-not-just-its-average)
-- [Using the Broadcast Channel API to Keep Your React Blog's Theme in Sync Across Open Tabs](https://blog-website-navy-one.vercel.app/blog/using-the-broadcast-channel-api-to-keep-your-react-blogs-theme-in-sync-across-open-tabs)
-- [Excel's WRAPROWS and WRAPCOLS: Turning a Flat List Into a Grid Without Dragging a Formula](https://blog-website-navy-one.vercel.app/blog/excels-wraprows-and-wrapcols-turning-a-flat-list-into-a-grid-without-dragging-a-formula)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
