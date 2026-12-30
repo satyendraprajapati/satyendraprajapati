@@ -124,11 +124,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 18 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 12 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 12 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 12 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 12 days ago
+- ⬆️ 18 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one 2 days ago
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 13 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 13 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 13 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 13 days ago
 
 <sub>Public activity since 2026-11-29. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
@@ -136,11 +136,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Deep-Copying Filter State in a React Dashboard with structuredClone() Instead of JSON.parse(JSON.stringify())](https://blog-website-navy-one.vercel.app/blog/deep-copying-filter-state-in-a-react-dashboard-with-structuredclone-instead-of-json-parse-json-stringify)
+- [Power BI's Scatter Chart Play Axis: Animating How a Metric Changes Over Time](https://blog-website-navy-one.vercel.app/blog/power-bis-scatter-chart-play-axis-animating-how-a-metric-changes-over-time)
+- [PowerPoint's Chart Styles and Change Colors Galleries: Restyling a Data Chart in One Click](https://blog-website-navy-one.vercel.app/blog/powerpoints-chart-styles-and-change-colors-galleries-restyling-a-data-chart-in-one-click)
+- [Using QUARTILE and PERCENTRANK to Rank and Segment Performance Data in Excel](https://blog-website-navy-one.vercel.app/blog/using-quartile-and-percentrank-to-rank-and-segment-performance-data-in-excel)
 - [DAX AVERAGEX, MINX, and MAXX: The SUMX Siblings Most Analysts Skip](https://blog-website-navy-one.vercel.app/blog/dax-averagex-minx-and-maxx-the-sumx-siblings-most-analysts-skip)
-- [Power Query's Column From Examples: Writing Transformation Logic by Showing Excel the Output](https://blog-website-navy-one.vercel.app/blog/power-querys-column-from-examples-writing-transformation-logic-by-showing-excel-the-output)
-- [Styling Markdown Content with Tailwind's Typography Plugin So You're Not Hand-Styling Every Element](https://blog-website-navy-one.vercel.app/blog/styling-markdown-content-with-tailwinds-typography-plugin-so-youre-not-hand-styling-every-element)
-- [Using PowerPoint's Pen and Highlighter Tools to Annotate Data Live During a Presentation](https://blog-website-navy-one.vercel.app/blog/using-powerpoints-pen-and-highlighter-tools-to-annotate-data-live-during-a-presentation)
-- [Connecting Excel to a SQL Database with Power Query Instead of CSV Exports](https://blog-website-navy-one.vercel.app/blog/connecting-excel-to-a-sql-database-with-power-query-instead-of-csv-exports)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
