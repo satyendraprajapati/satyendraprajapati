@@ -124,23 +124,23 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 18 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one 2 days ago
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 13 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 13 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 13 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 13 days ago
+- ⬆️ 17 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 14 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 14 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 14 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 14 days ago
 
-<sub>Public activity since 2026-11-29. Updated daily by GitHub Actions.</sub>
+<sub>Public activity since 2026-12-02. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
 
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Assigning Excel Macros to a Button, the Ribbon, or a Keyboard Shortcut (So You Don't Have to Open the VBA Editor)](https://blog-website-navy-one.vercel.app/blog/assigning-excel-macros-to-a-button-the-ribbon-or-a-keyboard-shortcut)
+- [Conditional Formatting Rules for Power BI Card and KPI Visuals: Going Beyond Tables and Matrices](https://blog-website-navy-one.vercel.app/blog/conditional-formatting-rules-for-power-bi-card-and-kpi-visuals-going-beyond-tables-and-matrices)
+- [Exporting PowerPoint Data Slides as SVG Files for Crisp, Resizable Charts in Reports and Web Portfolios](https://blog-website-navy-one.vercel.app/blog/exporting-powerpoint-data-slides-as-svg-files-for-crisp-resizable-charts)
+- [Preventing a Flash of the Wrong Theme on Load in Your React Blog's Dark/Light Toggle](https://blog-website-navy-one.vercel.app/blog/preventing-a-flash-of-the-wrong-theme-on-load-in-your-react-blogs-dark-light-toggle)
 - [Deep-Copying Filter State in a React Dashboard with structuredClone() Instead of JSON.parse(JSON.stringify())](https://blog-website-navy-one.vercel.app/blog/deep-copying-filter-state-in-a-react-dashboard-with-structuredclone-instead-of-json-parse-json-stringify)
-- [Power BI's Scatter Chart Play Axis: Animating How a Metric Changes Over Time](https://blog-website-navy-one.vercel.app/blog/power-bis-scatter-chart-play-axis-animating-how-a-metric-changes-over-time)
-- [PowerPoint's Chart Styles and Change Colors Galleries: Restyling a Data Chart in One Click](https://blog-website-navy-one.vercel.app/blog/powerpoints-chart-styles-and-change-colors-galleries-restyling-a-data-chart-in-one-click)
-- [Using QUARTILE and PERCENTRANK to Rank and Segment Performance Data in Excel](https://blog-website-navy-one.vercel.app/blog/using-quartile-and-percentrank-to-rank-and-segment-performance-data-in-excel)
-- [DAX AVERAGEX, MINX, and MAXX: The SUMX Siblings Most Analysts Skip](https://blog-website-navy-one.vercel.app/blog/dax-averagex-minx-and-maxx-the-sumx-siblings-most-analysts-skip)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
