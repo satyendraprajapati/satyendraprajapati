@@ -124,11 +124,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 17 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 14 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 14 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 14 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 14 days ago
+- ⬆️ 19 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one today
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 15 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 15 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 15 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 15 days ago
 
 <sub>Public activity since 2026-12-02. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
@@ -136,11 +136,11 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Excel's Inquire Add-In: Mapping Workbook Relationships Before You Hand Off a Report](https://blog-website-navy-one.vercel.app/blog/excels-inquire-add-in-mapping-workbook-relationships-before-you-hand-off-a-report)
+- [Native CSS Nesting: Writing Scoped Styles Without Sass in Your Vite + React Blog](https://blog-website-navy-one.vercel.app/blog/native-css-nesting-writing-scoped-styles-without-sass-in-your-vite-react-blog)
+- [Power BI Workspace Roles: What Admin, Member, Contributor, and Viewer Can Actually Do](https://blog-website-navy-one.vercel.app/blog/power-bi-workspace-roles-what-admin-member-contributor-and-viewer-can-actually-do)
+- [PowerPoint's Summary Zoom: Building a Clickable Home Slide for a Multi-Section Data Deck](https://blog-website-navy-one.vercel.app/blog/powerpoints-summary-zoom-building-a-clickable-home-slide-for-a-multi-section-data-deck)
 - [Assigning Excel Macros to a Button, the Ribbon, or a Keyboard Shortcut (So You Don't Have to Open the VBA Editor)](https://blog-website-navy-one.vercel.app/blog/assigning-excel-macros-to-a-button-the-ribbon-or-a-keyboard-shortcut)
-- [Conditional Formatting Rules for Power BI Card and KPI Visuals: Going Beyond Tables and Matrices](https://blog-website-navy-one.vercel.app/blog/conditional-formatting-rules-for-power-bi-card-and-kpi-visuals-going-beyond-tables-and-matrices)
-- [Exporting PowerPoint Data Slides as SVG Files for Crisp, Resizable Charts in Reports and Web Portfolios](https://blog-website-navy-one.vercel.app/blog/exporting-powerpoint-data-slides-as-svg-files-for-crisp-resizable-charts)
-- [Preventing a Flash of the Wrong Theme on Load in Your React Blog's Dark/Light Toggle](https://blog-website-navy-one.vercel.app/blog/preventing-a-flash-of-the-wrong-theme-on-load-in-your-react-blogs-dark-light-toggle)
-- [Deep-Copying Filter State in a React Dashboard with structuredClone() Instead of JSON.parse(JSON.stringify())](https://blog-website-navy-one.vercel.app/blog/deep-copying-filter-state-in-a-react-dashboard-with-structuredclone-instead-of-json-parse-json-stringify)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
