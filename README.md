@@ -124,23 +124,23 @@ At **Switz International** I turn day-to-day business data into reports that man
 ## ⚡ Latest GitHub activity
 
 <!--START:activity-->
-- ⬆️ 19 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one today
-- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 15 days ago
-- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 15 days ago
-- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 15 days ago
-- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 15 days ago
+- ⬆️ 18 pushes to [blog-website](https://github.com/satyendraprajapati/blog-website) · last one yesterday
+- ⬆️ 1 push to [mis-saas](https://github.com/satyendraprajapati/mis-saas) · 16 days ago
+- ⬆️ 1 push to [mearn_project](https://github.com/satyendraprajapati/mearn_project) · 16 days ago
+- ⬆️ 1 push to [NetflixClone](https://github.com/satyendraprajapati/NetflixClone) · 16 days ago
+- ⬆️ 1 push to [MIS_SAASV01](https://github.com/satyendraprajapati/MIS_SAASV01) · 16 days ago
 
-<sub>Public activity since 2026-12-02. Updated daily by GitHub Actions.</sub>
+<sub>Public activity since 2026-12-03. Updated daily by GitHub Actions.</sub>
 <!--END:activity-->
 
 ## ✍️ Latest from my blog
 
 <!--START:blog-->
+- [Building a RACI Matrix in Excel for Data Analytics Projects](https://blog-website-navy-one.vercel.app/blog/building-a-raci-matrix-in-excel-for-data-analytics-projects)
+- [CSS Custom Properties: Design Tokens Your JavaScript (and Charts) Can Actually Read](https://blog-website-navy-one.vercel.app/blog/css-custom-properties-design-tokens-your-javascript-and-charts-can-actually-read)
+- [DAX Logical Functions: AND, OR, NOT, and IN Explained for Power BI Measures](https://blog-website-navy-one.vercel.app/blog/dax-logical-functions-and-or-not-and-in-explained-for-power-bi-measures)
+- [Handling Q&A and Pushback During a Data Presentation Without Losing Credibility](https://blog-website-navy-one.vercel.app/blog/handling-qa-and-pushback-during-a-data-presentation-without-losing-credibility)
 - [Excel's Inquire Add-In: Mapping Workbook Relationships Before You Hand Off a Report](https://blog-website-navy-one.vercel.app/blog/excels-inquire-add-in-mapping-workbook-relationships-before-you-hand-off-a-report)
-- [Native CSS Nesting: Writing Scoped Styles Without Sass in Your Vite + React Blog](https://blog-website-navy-one.vercel.app/blog/native-css-nesting-writing-scoped-styles-without-sass-in-your-vite-react-blog)
-- [Power BI Workspace Roles: What Admin, Member, Contributor, and Viewer Can Actually Do](https://blog-website-navy-one.vercel.app/blog/power-bi-workspace-roles-what-admin-member-contributor-and-viewer-can-actually-do)
-- [PowerPoint's Summary Zoom: Building a Clickable Home Slide for a Multi-Section Data Deck](https://blog-website-navy-one.vercel.app/blog/powerpoints-summary-zoom-building-a-clickable-home-slide-for-a-multi-section-data-deck)
-- [Assigning Excel Macros to a Button, the Ribbon, or a Keyboard Shortcut (So You Don't Have to Open the VBA Editor)](https://blog-website-navy-one.vercel.app/blog/assigning-excel-macros-to-a-button-the-ribbon-or-a-keyboard-shortcut)
 <!--END:blog-->
 
 <img src="assets/divider.svg" width="100%" alt="">
